@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydrostatic test campaign — Prince Gill</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="../index.html">Prince Gill</a>
+    <div class="nav-links">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="project-hero">
+  <div class="wrap">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <p class="eyebrow">SARP · Society of Advanced Rocket Propulsion</p>
+    <h1>Hydrostatic test campaign</h1>
+    <p class="lead">Before hotfire, the thrust chamber has to prove it can hold at operating pressures. I authored the P&amp;ID and test procedure along with designing and machining the puck that seals the chamber.</p>
+    <div class="facts">
+        <div><span>Role</span><span>Engine Development Member</span></div>
+        <div><span>Date</span><span>Dec 19, 2026</span></div>
+        <div><span>Proof pressure</span><span>1,200 psi (1.5× MEOP)</span></div>
+        <div><span>Hardware</span><span>Thrust chamber</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="article">
+
+    <div class="gallery even">
+      <figure>
+        <img src="../images/FullyAssembled.jpeg" alt="Assembled thrust chamber with injector on a workbench">
+        <figcaption>Assembled thrust chamber with injector.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/PostTest.jpeg" alt="Thrust chamber strapped down on a tarp outdoors after the proof test">
+        <figcaption>Thrust chamber after the hydrostatic test.</figcaption>
+      </figure>
+    </div>
+
+    <div>
+      <h2>The objective</h2>
+      <p>The proof test is the last step before the thrust chamber is ready for hotfire. Following ASME B31.3, we pressurized it to 1,200 psi (1.5× MEOP), above anything it should see in operation.</p>
+      <p>I worked out how to fill, bleed, pressurize and depressurize the thrust chamber safely.</p>
+    </div>
+
+    <div>
+      <h2>What I did</h2>
+      <ul>
+          <li>Authored the P&amp;ID for the test setup.</li>
+          <li>Authored the hydrostatic test procedure.</li>
+          <li>Designed the hydrostatic puck, which plugs the thrust chamber, and machined it entirely on a lathe.</li>
+          <li>Cut a groove in the puck for an AS568-344 O-ring to seal in the water.</li>
+      </ul>
+    </div>
+
+    <div>
+      <h2>P&amp;ID</h2>
+      <img src="../images/PID.png" alt="P&amp;ID of the hydrostatic test setup">
+    </div>
+
+    <div>
+      <h2>Safety</h2>
+      <p>I calculated the safe distance for personnel to remain while the thrust chamber remained pressurized by converting the energy of any air in the system to weight in TNT and using the standard safe blast radius of that weight of TNT as the safe distance.</p>
+    </div>
+
+    <div>
+      <h2>Manufactured Testing Hardware</h2>
+    </div>
+
+    <div class="gallery even">
+      <figure>
+        <img src="../images/HydroPuck.jpeg" alt="Machined aluminum hydrostatic test puck with a red O-ring">
+        <figcaption>Testing hardware machined: finished hydrostatic test puck.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/MachiningHydroPuck.jpeg" alt="Hydrostatic puck being machined on a lathe">
+        <figcaption>Testing hardware machined: machining the hydrostatic puck on a lathe.</figcaption>
+      </figure>
+    </div>
+
+    <div>
+      <h2>Results</h2>
+      <p>The thrust chamber held 1,200 psi for 60 minutes with a 20psi/min leak due to a poorly seated quick disconnect. I chose to maintain pressure by continued use of the handpump while pressure dropped.</p>
+      <p>The bolt holes in the jacket yielded slightly at the retaining ring end of the assembly. I used a simplified lug analysis to model the bolt holes which averaged the bearing stress across the projected area of the bolt meaning the analysis overestimated contact area. Through the 60 minute hold the contact area increased so area grew and stress dropped and that is what I would assume stopped any more yielding and allowed the system to remain static through the 60 minute hold</p>
+    </div>
+
+    <div>
+      <h2>What I learned</h2>
+      <p>How to proof a pressure system while keeping people safe.</p>
+    </div>
+
+    <div class="next">
+      <a href="combustion-chamber.html">← Mechanical design of the thrust chamber &amp; nozzle</a>
+      <a href="spark-igniter.html">Augmented Spark Igniter (ASI) →</a>
+    </div>
+  </div>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk engineering</h2>
+      <p>Seattle, WA · Open to engineering internships</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="mailto:pgill5@uw.edu">pgill5@uw.edu</a>
+      <a class="btn" href="mailto:princesinghgill2007@gmail.com">princesinghgill2007@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

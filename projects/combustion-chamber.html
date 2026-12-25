@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mechanical design of thrust chamber &amp; nozzle — Prince Gill</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="../index.html">Prince Gill</a>
+    <div class="nav-links">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="project-hero">
+  <div class="wrap">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <p class="eyebrow">SARP · Society of Advanced Rocket Propulsion</p>
+    <h1>Mechanical design of thrust chamber &amp; nozzle</h1>
+    <p class="lead">SARP is building a 1200 lbf liquid rocket engine that the team intends to fly if hotfire succeeds. I owned the mechanical design of the thrust chamber’s retention and sealing hardware and designed the ignition system.</p>
+    <div class="facts">
+        <div><span>Role</span><span>Engine Development Member</span></div>
+        <div><span>Dates</span><span>Sep 2026 – Present</span></div>
+        <div><span>Engine</span><span>1200 lbf, 2 s burn</span></div>
+        <div><span>Tools</span><span>SolidWorks, Python, lathe, mill</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="article">
+
+    <div class="gallery">
+      <figure>
+        <img src="../images/VisualAid.png" alt="Section view of the thrust chamber with arrows showing the pressure loads on the injector and nozzle">
+        <figcaption>Section view of the thrust chamber in SolidWorks, showing the chamber-pressure loads on the injector and nozzle that the radial bolts carry.</figcaption>
+      </figure>
+    </div>
+
+    <div>
+      <h2>The problem</h2>
+      <p>The propellants burn in the thrust chamber at up to 800 psi before the nozzle accelerates the exhaust and we needed an ignition system to ignite our propellants</p>
+      <p>My task was to make the ablative chamber liner and nozzle easy to remove, while keeping the nozzle retained during firing. And create a reliable ignition system. </p>
+    </div>
+
+    <div>
+      <h2>The Solution I Presented</h2>
+      <ul>
+        <li>A retaining ring that can be bolted through the jacket that transfers the load the nozzle experiences from the nozzle and into the jacket. Ensuring that the nozzle stays in place. Post fire the bolts can be removed and the entire inner lining of the chamber will be removed and replaced.</li>
+        <li>A solid propellant puck that is held up by a thin layer of ABS, a nuclear and sure fire method of making sure the propellants ignite.</li>
+    </div>
+
+    <div>
+      <h2>What I did</h2>
+      <ul>
+          <li>Designed the retention system.</li>
+          <li>Designed the ignition system: a solid-propellant puck that burns for under a second, held in by a thin ABS tube printed to break away in layers.</li>
+          <li>Designed and machined the nozzle retaining ring to carry 9,000 lbf at MEOP with a minimum factor of safety of 2.</li>
+          <li>Sized the O-ring glands using AS5857A groove dimensions.</li>
+          <li>Drafted the engineering drawings and manufacturing procedures</li>
+      </ul>
+    </div>
+
+    <div>
+      <h2>Bolt factors of safety</h2>
+      <p>Bearing, tearout and net-section tension stay above a factor of safety of 2 at both ends. The lowest is bearing at the nozzle end, so that is where failure would start.</p>
+      <table class="spec-table">
+        <thead>
+          <tr><th></th><th>Nozzle end (retaining ring)</th><th>Injector end</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Bolt count</td><td>14</td><td>16</td></tr>
+          <tr><td>Bearing</td><td class="low">2.42</td><td>2.64</td></tr>
+          <tr><td>Tearout</td><td>2.92</td><td>3.02</td></tr>
+          <tr><td>Net-section tension</td><td>5.71</td><td>4.29</td></tr>
+          <tr><td>Bolt shear</td><td>3.54</td><td>6.19</td></tr>
+        </tbody>
+      </table>
+      <p class="mono">Factors of safety at MEOP: on yield for bearing, tearout and net-section tension, and on ultimate for bolt shear.</p>
+    </div>
+
+    <div>
+      <h2>Load calculation</h2>
+      <p>Pressure changes along the converging and diverging sections of the nozzle. Isentropic flow relations give the pressure at each point from the local area ratio.</p>
+      <p>(1) Area–Mach relation</p>
+      <div style="background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font-size:19px;margin:8px 0 16px"><math display="block"><mfrac><mi>A</mi><msup><mi>A</mi><mo>*</mo></msup></mfrac><mo>=</mo><mfrac><mn>1</mn><mi>M</mi></mfrac><msup><mrow><mo>[</mo><mfrac><mn>2</mn><mrow><mi>γ</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mfrac><mrow><mi>γ</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></mfrac><msup><mi>M</mi><mn>2</mn></msup><mo>)</mo></mrow><mo>]</mo></mrow><mfrac><mrow><mi>γ</mi><mo>+</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo>(</mo><mi>γ</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac></msup></math></div>
+      <p>(2) Static-to-chamber pressure</p>
+      <div style="background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font-size:19px;margin:8px 0 16px"><math display="block"><mfrac><mi>p</mi><msub><mi>p</mi><mn>0</mn></msub></mfrac><mo>=</mo><msup><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mfrac><mrow><mi>γ</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></mfrac><msup><mi>M</mi><mn>2</mn></msup><mo>)</mo></mrow><mrow><mo>−</mo><mfrac><mi>γ</mi><mrow><mi>γ</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></msup></math></div>
+      <p><em>A*</em>: throat area; <em>p</em><sub>0</sub>: chamber (stagnation) pressure; γ: ratio of specific heats.</p>
+      <p>Equation 1 gives the Mach number at each station from the local area ratio, and Equation 2 converts that Mach number to static pressure. I integrated this pressure over the nozzle's axial projected area to get the net axial load at MEOP, then used the same method on the injector face.</p>
+      <p class="mono">Reference: Sutton &amp; Biblarz, <em>Rocket Propulsion Elements</em>, 9th ed., Ch. 3.</p>
+    </div>
+
+    <div class="gallery even">
+      <figure>
+        <img src="../images/SplitRing.png" alt="Retaining ring CAD model">
+        <figcaption>Retaining ring in SolidWorks.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/RetainingRing.jpeg" alt="Finished machined aluminum retaining ring">
+        <figcaption>I turned the body on a lathe, drilled the radial holes on a 5-axis machine to align them with the chamber jacket holes, and hand tapped every hole.</figcaption>
+      </figure>
+    </div>
+
+    <div>
+      <h2>Results</h2>
+      <p>The chamber held a 1,200 psi (1.5× MEOP) proof test for 60 minutes with hand pumping to make up a leak at a quick disconnect. Hot Fire pending</p>
+    </div>
+
+    <div>
+      <h2>What I learned</h2>
+      <p>Design for manufacturing, machining, engineering drawings and bolt sizing.</p>
+    </div>
+
+    <div class="next">
+      <a href="../index.html#projects">← All projects</a>
+      <a href="hydrostatic-test.html">Hydrostatic test campaign →</a>
+    </div>
+  </div>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk engineering</h2>
+      <p>Seattle, WA · Open to engineering internships</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="mailto:pgill5@uw.edu">pgill5@uw.edu</a>
+      <a class="btn" href="mailto:princesinghgill2007@gmail.com">princesinghgill2007@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

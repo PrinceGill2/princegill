@@ -53,7 +53,7 @@
 
     <div>
       <h2>The objective</h2>
-      <p>The proof test is the last step before the thrust chamber is ready for hotfire. Following ASME B31.3, we pressurized it to 1,200 psi (1.5× MEOP), above anything it should see in operation.</p>
+      <p>The proof test is the last step before the thrust chamber is ready for hotfire. Following ASME B31.3, we pressurized it to 1,200 psi (1.5× MEOP).</p>
       <p>I worked out how to fill, bleed, pressurize and depressurize the thrust chamber safely.</p>
     </div>
 
@@ -74,7 +74,7 @@
 
     <div>
       <h2>Safety</h2>
-      <p>I calculated the safe distance for personnel to remain while the thrust chamber remained pressurized by converting the energy of any air in the system to weight in TNT and using the standard safe blast radius of that weight of TNT as the safe distance.</p>
+      <p>I calculated the safe distance for personnel to remain while the thrust chamber remained pressurized by converting the energy of any air in the system to weight in TNT and using the standard safe blast radius of that weight of TNT as the safe distance. That distance was 21 feet.</p>
     </div>
 
     <div>
@@ -95,7 +95,7 @@
     <div>
       <h2>Results</h2>
       <p>The thrust chamber held 1,200 psi for 60 minutes with a 20psi/min leak due to a poorly seated quick disconnect. I chose to maintain pressure by continued use of the handpump while pressure dropped.</p>
-      <p>The bolt holes in the jacket yielded slightly at the retaining ring end of the assembly. I used a simplified lug analysis to model the bolt holes, which averages the bearing stress across the projected area of the bolt. In reality the holes are 0.26 in and the bolts are 0.25 in, so at first each bolt only contacted a narrow strip of the hole instead of the full projected area. The stress there was a lot higher than the analysis showed, so the hole yielded.</p>
+      <p>The bolt holes in the jacket yielded slightly at the retaining ring end of the assembly. I used a simplified lug analysis to model the bolt holes, which averages the bearing stress across the projected area of the bolt. In reality the holes are 0.26 in and the bolts are 0.25 in, so at first each bolt only contacted a narrow strip of the hole instead of the full projected area. Smaller area, same force, so stress increases and the area yields.</p>
       <p>As it yielded, the contact area grew and the stress dropped. I would assume that is what stopped any more yielding and let the chamber hold for the full 60 minutes.</p>
       <p>To check this, I modeled one bolt hole in Ansys with a 0.25 in bolt in a 0.26 in hole, using frictionless contact and a material model that lets the aluminum yield. At the hydrostatic load, the only yielding was a small area at the bottom of the hole where the bolt pushes. The rest of the plate stayed elastic.</p>
     </div>

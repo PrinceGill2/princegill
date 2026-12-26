@@ -97,6 +97,18 @@
       <p>The thrust chamber held 1,200 psi for 60 minutes with a 20psi/min leak due to a poorly seated quick disconnect. I chose to maintain pressure by continued use of the handpump while pressure dropped.</p>
       <p>The bolt holes in the jacket yielded slightly at the retaining ring end of the assembly. I used a simplified lug analysis to model the bolt holes, which averages the bearing stress across the projected area of the bolt. In reality the holes are 0.26 in and the bolts are 0.25 in, so at first each bolt only contacted a narrow strip of the hole instead of the full projected area. The stress there was a lot higher than the analysis showed, so the hole yielded.</p>
       <p>As it yielded, the contact area grew and the stress dropped. I would assume that is what stopped any more yielding and let the chamber hold for the full 60 minutes.</p>
+      <p>To check this, I modeled one bolt hole in Ansys with a 0.25 in bolt in a 0.26 in hole, using frictionless contact and a material model that lets the aluminum yield. At the hydrostatic load, the only yielding was a small area at the bottom of the hole where the bolt pushes. The rest of the plate stayed elastic.</p>
+    </div>
+
+    <div class="gallery even">
+      <figure>
+        <img src="../images/FEAWithPin.png" alt="Ansys contact model of a bolt pushing on a bolt hole in the chamber jacket">
+        <figcaption>Contact model with the bolt hidden, showing where the hole yielded (plastic strain).</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/FEAWithoutPin.png" alt="Ansys plastic strain result at the bottom of the bolt hole with the bolt hidden">
+        <figcaption>Same contact model of the bolt showing bolt hole with the bolt in place.</figcaption>
+      </figure>
     </div>
 
     <div>
@@ -107,7 +119,7 @@
     <div class="next">
       <a href="combustion-chamber.html">← Mechanical design of the thrust chamber &amp; nozzle</a>
       <a href="spark-igniter.html">Augmented Spark Igniter (ASI) →</a>
-    </div>g
+    </div>
   </div>
 </main>
 

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solid propellant ignition system — Prince Gill</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="../index.html">Prince Gill</a>
+    <div class="nav-links">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="project-hero">
+  <div class="wrap">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <p class="eyebrow">SARP · Society of Advanced Rocket Propulsion</p>
+    <h1>Solid propellant ignition system</h1>
+    <p class="lead">Increasing reliability of the ignition system and characterizing behavior</p>
+    <div class="facts">
+        <div><span>Role</span><span>Engine Development Member</span></div>
+        <div><span>Dates</span><span>Sep 2026 – Present</span></div>
+        <div><span>Engine</span><span>1200 lbf, 2 s burn</span></div>
+        <div><span>Tools</span><span>SolidWorks, MATLAB, Python, CEA, 3D printing</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="article">
+
+    <div class="gallery">
+      <figure>
+        <img src="../images/IgnitionVisual.png" alt="Section view of the solid propellant ignition system">
+      </figure>
+    </div>
+
+    <div>
+      <h2>Summary</h2>
+      <p>Our ignition system is a solid propellant puck that is held in place by an ABS sleeve, the puck is lit by e-matches and has proven to be a reliable ignition system that has been used by other teams and was used by us the previous year.</p>
+    </div>
+
+    <div>
+      <h2>The problem</h2>
+      <p>Though reliable, the igniter's ABS sleeve had caused one issue that I identified when I came on the team. The data shows pressure spikes ranging from 50 to 150 psi through last year's 6 second burn which, when the time stamps of the pressure transducer were lined up with the video of the thrust chamber, roughly match when large chunks of material exited the nozzle.</p>
+      <p>The solid propellant puck burns quickly and completely but the ABS liner is a lot more fragile and doesn't burn as quickly. I concluded that the material leaving the nozzle was the ABS liner. I looked at the ablative material that we had kept after the burn (using proper PPE while inspecting of course) and found that the main ablative liner, nozzle etc. ablated as it should with no large chunks missing and only a few millimeters shaved off in ID. Meaning the ABS liner was what was leaving the nozzle in larger chunks.</p>
+      <p>The ABS clogging the throat is known to cause a pressure spike as</p>
+      <div style="background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font-size:19px;margin:8px 0 16px"><math display="block"><msub><mi>P</mi><mi>c</mi></msub><mo>=</mo><mfrac><mrow><mover><mi>m</mi><mo>˙</mo></mover><msup><mi>C</mi><mo>*</mo></msup></mrow><msub><mi>A</mi><mi>t</mi></msub></mfrac></math></div>
+      <p>and the area of the throat functionally decreases when ABS occupies some of the area briefly.</p>
+      <!-- FINISH THIS SENTENCE, then delete this line and the closing arrow line:
+      <p>We would want to minimize this issue as ...</p>
+      -->
+    </div>
+
+    <div>
+      <h2>Solution</h2>
+      <p>The ABS liner is now being printed to be much thinner than last year's and with taller layer lines so that the liner can break along those layer lines and will allow much smaller chunks of ABS to fly out of the nozzle when it does inevitably break.</p>
+    </div>
+
+    <!-- LINER PHOTOS: put the images in the images folder, fix the names, then delete this line and the closing arrow line
+    <div class="gallery even">
+      <figure>
+        <img src="../images/LinerPhoto1.jpeg" alt="ABS liner">
+      </figure>
+      <figure>
+        <img src="../images/LinerPhoto2.jpeg" alt="Main ablative liner after the burn">
+      </figure>
+    </div>
+    -->
+
+    <!-- IGNITION SIM: fill in, then delete this line and the closing arrow line
+    <div>
+      <h2>Ignition simulation</h2>
+      <p>...</p>
+    </div>
+    <div class="gallery">
+      <figure>
+        <img src="../images/IgnitionSim.png" alt="Ignition transient simulation result">
+      </figure>
+    </div>
+    -->
+
+    <div class="next">
+      <a href="combustion-chamber.html">← Mechanical design of the thrust chamber &amp; nozzle</a>
+      <a href="hydrostatic-test.html">Hydrostatic test campaign →</a>
+    </div>
+  </div>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk engineering</h2>
+      <p>Seattle, WA · Open to engineering internships</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="mailto:pgill5@uw.edu">pgill5@uw.edu</a>
+      <a class="btn" href="mailto:princesinghgill2007@gmail.com">princesinghgill2007@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

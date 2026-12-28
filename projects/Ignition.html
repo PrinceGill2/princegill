@@ -54,6 +54,14 @@
     <div>
       <h2>The problem</h2>
       <p>Though reliable, the igniter's ABS sleeve had caused one issue that I identified when I came on the team. The data shows pressure spikes ranging from 50 to 150 psi through last year's 6 second burn which, when the time stamps of the pressure transducer were lined up with the video of the thrust chamber, roughly match when large chunks of material exited the nozzle.</p>
+      <div class="gallery even" style="margin:16px 0">
+        <figure>
+          <img src="../images/HotfireDebris.png" alt="Material flying out of the nozzle during last year's hotfire">
+        </figure>
+        <figure>
+          <img src="../images/PressureSpike.png" alt="Chamber pressure data showing the pressure spike">
+        </figure>
+      </div>
       <p>The solid propellant puck burns quickly and completely but the ABS liner is a lot more fragile and doesn't burn as quickly. I concluded that the material leaving the nozzle was the ABS liner. I looked at the ablative material that we had kept after the burn (using proper PPE while inspecting of course) and found that the main ablative liner, nozzle etc. ablated as it should with no large chunks missing and only a few millimeters shaved off in ID. Meaning the ABS liner was what was leaving the nozzle in larger chunks.</p>
       <p>The ABS clogging the throat is known to cause a pressure spike as</p>
       <div style="background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font-size:19px;margin:8px 0 16px"><math display="block"><msub><mi>P</mi><mi>c</mi></msub><mo>=</mo><mfrac><mrow><mover><mi>m</mi><mo>˙</mo></mover><msup><mi>C</mi><mo>*</mo></msup></mrow><msub><mi>A</mi><mi>t</mi></msub></mfrac></math></div>
@@ -79,17 +87,19 @@
     </div>
     -->
 
-    <!-- IGNITION SIM: fill in, then delete this line and the closing arrow line
     <div>
-      <h2>Ignition simulation</h2>
-      <p>...</p>
+      <h2>Characterizing behavior</h2>
+      <p>As the propellant puck is our ignition, I've added the ignition transient it presents into our simulation of the rocket's thrust curve.</p>
     </div>
-    <div class="gallery">
+
+    <div class="gallery even">
       <figure>
-        <img src="../images/IgnitionSim.png" alt="Ignition transient simulation result">
+        <img src="../images/SimBefore.png" alt="Simulated thrust curve before adding the ignition transient">
+      </figure>
+      <figure>
+        <img src="../images/SimAfter.png" alt="Simulated thrust curve after adding the ignition transient">
       </figure>
     </div>
-    -->
 
     <div class="next">
       <a href="combustion-chamber.html">← Mechanical design of the thrust chamber &amp; nozzle</a>
